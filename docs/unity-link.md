@@ -40,6 +40,7 @@ Plaintext is UTF-8 JSON, one message:
 | `event` | app → UnityOS      | `e`: one event, exactly as posted to the backend         |
 | `ping`  | app → UnityOS      | Heartbeat, every 2 s over Bluetooth while the app is in front |
 | `cmd`   | UnityOS → calculator | `c`: `advance` \| `reset` \| `keyboardOff`, `id`: dedupe key. Over Wi-Fi only (Bluetooth belongs to Air Lock then); the same id also goes to the backend's `POST /api/commands`, which relays it on `/api/stream` as `event: command`. The calculator acts on the first copy. |
+| `reveal`| calculator → UnityOS | `op`: `card` \| `arm` \| `disarm`, optional `code` (3-digit `rrs`), optional `n` (rows). UnityOS relays it to the reveal board over USB (below). **Reserved** — the calculator side isn't built yet. |
 
 On every new Bluetooth subscription or Wi-Fi connection the app sends `hello`, then replays its
 last 30 events, so UnityOS catches up after a dropout (kept short so a reconnect doesn't queue
@@ -79,6 +80,26 @@ requests MTU 517).
 
 Bonjour service `_ulink._tcp`, a WebSocket at `/`. Each binary message is one frame. Plain `ws`:
 the frames are already sealed.
+
+## Reveal board (USB)
+
+A separate leg, not a channel: UnityOS drives the `wifi_reveal` board (ESP32-C3,
+[`hacker/wifi_reveal`](../hacker/wifi_reveal)) over USB-C as a CDC-ACM serial device at 115200. The
+S24 is the bridge — the iPhone picks the card (a `reveal` frame above), UnityOS turns it into the
+board's line protocol:
+
+| Line        | Does                                                          |
+|-------------|---------------------------------------------------------------|
+| `C<rr><s>`  | select card: rank `01`–`13`, suit `1`–`4` (`1=♠ 2=♦ 3=♥ 4=♣`) |
+| `N<nn>`     | row count (clamped 1–24)                                       |
+| `A` / `s`   | arm (start broadcasting)                                      |
+| `X` / `x`   | disarm                                                        |
+| `?`         | status                                                        |
+
+Every line is answered with `card=… suit=… n=…/… state=armed|idle ch=…`, mirrored into the
+settings-drawer control. The board auto-disarms after ~110 s as a safety. `Reveal.handle()` is the
+entry point for the iPhone's `reveal` frame; until the calculator side lands it's driven by hand
+from the drawer (Connect → card code → Arm).
 
 ## Test vectors
 

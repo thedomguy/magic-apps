@@ -40,7 +40,7 @@ Plaintext is UTF-8 JSON, one message:
 | `event` | app → UnityOS      | `e`: one event, exactly as posted to the backend         |
 | `ping`  | app → UnityOS      | Heartbeat, every 2 s over Bluetooth while the app is in front |
 | `cmd`   | UnityOS → calculator | `c`: `advance` \| `reset` \| `keyboardOff`, `id`: dedupe key. Over Wi-Fi only (Bluetooth belongs to Air Lock then); the same id also goes to the backend's `POST /api/commands`, which relays it on `/api/stream` as `event: command`. The calculator acts on the first copy. |
-| `reveal`| calculator → UnityOS | `op`: `card` \| `arm` \| `disarm`, optional `code` (3-digit `rrs`), optional `n` (rows). UnityOS relays it to the reveal board over USB (below). **Reserved** — the calculator side isn't built yet. |
+| `reveal`| calculator → UnityOS | `op`: `card` \| `arm` \| `disarm`, optional `code` (3-digit `rrs`), optional `n` (rows). `LinkHub.frame` routes it to `Reveal.handle`, which drives the board over USB (below). |
 
 On every new Bluetooth subscription or Wi-Fi connection the app sends `hello`, then replays its
 last 30 events, so UnityOS catches up after a dropout (kept short so a reconnect doesn't queue
@@ -97,9 +97,10 @@ board's line protocol:
 | `?`         | status                                                        |
 
 Every line is answered with `card=… suit=… n=…/… state=armed|idle ch=…`, mirrored into the
-settings-drawer control. The board auto-disarms after ~110 s as a safety. `Reveal.handle()` is the
-entry point for the iPhone's `reveal` frame; until the calculator side lands it's driven by hand
-from the drawer (Connect → card code → Arm).
+settings-drawer control. The board auto-disarms after ~110 s as a safety. The calculator sends the
+`reveal` frame when the performer keys a card (hold `.`, then the three `rrs` digits); `LinkHub.frame`
+routes it to `Reveal.handle`. The drawer control also drives it by hand (Connect → card code → Arm)
+for bench testing.
 
 ## Test vectors
 

@@ -25,9 +25,9 @@
 static const uint8_t kChannel = 6;          // 2.4 GHz channel to broadcast on
 static const uint8_t kDefaultRank = 12;     // Queen  (bench default)
 static const uint8_t kDefaultSuit = 3;      // Hearts (per suit table below)
-static const uint8_t kDefaultRows = 12;
-static const uint8_t MAX_ROWS = 24;         // clamp: keeps the "turn it up"
-                                            // knob a prop, not a flood
+static const uint8_t kDefaultRows = 40;     // blast a screenful by default
+static const uint8_t MAX_ROWS = 64;         // ceiling: one card name in many copies — bounded,
+                                            // not a random-SSID flood
 static const uint32_t AUTO_DISARM_MS = 110000;  // self-stop if left armed
 
 // Suit table — index 1..4. Change this mapping to whatever you drill.
@@ -82,34 +82,31 @@ static const uint8_t kBeaconTail[] = {
 };
 
 // ---- SSID generation ------------------------------------------------------
-// Build the card's plain name, then fill gSsids with up to gWantRows distinct
-// rows: the same name framed by a varying number of suit icons left/right.
-// Each distinct (prefix,suffix) icon count makes a distinct SSID that still
-// reads as the card. Variants that would exceed 32 bytes are skipped, which
-// naturally caps row count for longer card names (e.g. DIAMONDS/CLUBS).
+// Every row is the SAME string — "<icon> <name> <icon>", e.g. "♥ QUEEN OF HEARTS ♥" — so the
+// Wi-Fi list fills with one card. A phone collapses rows with an identical SSID into one, so each
+// row is made distinct only by invisible leading/trailing spaces: same look, different bytes. How
+// many fit is bounded by the 32-byte SSID cap (fewer for longer suit names).
 static void regenerate() {
   snprintf(gCardName, sizeof(gCardName), "%s OF %s",
            kRanks[gRank], kSuits[gSuit].word);
   const char *icon = kSuits[gSuit].icon;
 
+  char base[40];
+  int baseLen = snprintf(base, sizeof(base), "%s %s %s", icon, gCardName, icon);
+  int slack = 32 - baseLen;
+  if (slack < 0) slack = 0;
+
   gSsidCount = 0;
-  for (int total = 1; total <= 8 && gSsidCount < gWantRows; ++total) {
-    for (int pre = 0; pre <= total && gSsidCount < gWantRows; ++pre) {
-      int suf = total - pre;
-      if (pre > 4 || suf > 4) continue;
-
-      char s[48];
+  for (int total = 0; total <= slack && gSsidCount < gWantRows; ++total) {
+    for (int lead = 0; lead <= total && gSsidCount < gWantRows; ++lead) {
+      int trail = total - lead;
+      char *s = gSsids[gSsidCount];
       int n = 0;
-      for (int i = 0; i < pre; ++i) n += snprintf(s + n, sizeof(s) - n, "%s", icon);
-      if (pre) n += snprintf(s + n, sizeof(s) - n, " ");
-      n += snprintf(s + n, sizeof(s) - n, "%s", gCardName);
-      if (suf) n += snprintf(s + n, sizeof(s) - n, " ");
-      for (int i = 0; i < suf; ++i) n += snprintf(s + n, sizeof(s) - n, "%s", icon);
-
-      if (n <= 32) {                       // 802.11 SSID byte cap
-        memcpy(gSsids[gSsidCount], s, n + 1);
-        ++gSsidCount;
-      }
+      for (int i = 0; i < lead; ++i) s[n++] = ' ';
+      memcpy(s + n, base, baseLen); n += baseLen;
+      for (int i = 0; i < trail; ++i) s[n++] = ' ';
+      s[n] = '\0';
+      ++gSsidCount;
     }
   }
 }
@@ -207,5 +204,5 @@ void loop() {
       for (uint8_t i = 0; i < gSsidCount; ++i) sendBeacon(gSsids[i], 0x10 + i);
     }
   }
-  delay(100);
+  delay(40);  // ~25 bursts/sec per row, so a phone's periodic scan always catches them
 }

@@ -1,0 +1,11 @@
+{
+  "checks": [
+    "assembly-guide: pages, content bounds, SVG text bounds and collisions passed",
+    "cutout-templates: pages, content bounds, SVG text bounds and collisions passed",
+    "Viewer controls and mobile overflow passed"
+  ],
+  "limitations": [
+    "No physical prototype tested.",
+    "Arbitrary curve/arrow intersections require visual review."
+  ]
+}

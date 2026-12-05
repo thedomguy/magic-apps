@@ -1,0 +1,16 @@
+{
+  "assembly-guide": {
+    "pages": 3,
+    "a4_page_boxes": "pass"
+  },
+  "cutout-templates": {
+    "pages": 8,
+    "a4_page_boxes": "pass"
+  },
+  "vector_geometry": {
+    "calibration_squares": 8,
+    "master_outlines": 16,
+    "tolerance_mm": 0.1,
+    "result": "pass"
+  }
+}

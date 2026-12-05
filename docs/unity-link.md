@@ -39,6 +39,7 @@ Plaintext is UTF-8 JSON, one message:
 | `hello` | app → UnityOS      | `app` (`"calculator"` / `"notes"`), `name` (device), `v` (1) |
 | `event` | app → UnityOS      | `e`: one event, exactly as posted to the backend         |
 | `ping`  | app → UnityOS      | Heartbeat, every 2 s over Bluetooth while the app is in front |
+| `cmd`   | UnityOS → calculator | `c`: `advance` \| `reset` \| `keyboardOff`, `id`: dedupe key. Over Wi-Fi only (Bluetooth belongs to Air Lock then); the same id also goes to the backend's `POST /api/commands`, which relays it on `/api/stream` as `event: command`. The calculator acts on the first copy. |
 
 On every new Bluetooth subscription or Wi-Fi connection the app sends `hello`, then replays its
 last 30 events, so UnityOS catches up after a dropout (kept short so a reconnect doesn't queue

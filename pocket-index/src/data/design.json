@@ -1,0 +1,858 @@
+{
+  "P": {
+    "width": 72,
+    "body": 82,
+    "cardW": 63.5,
+    "cardH": 88.9,
+    "cardT": 0.32,
+    "sheet": 0.3,
+    "gap": 1.2,
+    "rail": 3,
+    "floor": 6,
+    "railH": 76,
+    "tabW": 20,
+    "step": 5,
+    "tape": 0.15
+  },
+  "dividers": [
+    {
+      "id": "D00",
+      "rank": "A",
+      "family": "left",
+      "widthMm": 72,
+      "bodyHeightMm": 82,
+      "tabHeightMm": 18,
+      "tabWidthMm": 20,
+      "tabOffsetMm": 2,
+      "exposureMm": 18,
+      "materialThicknessMm": 0.3
+    },
+    {
+      "id": "D01",
+      "rank": "2",
+      "family": "left",
+      "widthMm": 72,
+      "bodyHeightMm": 82,
+      "tabHeightMm": 23,
+      "tabWidthMm": 20,
+      "tabOffsetMm": 2,
+      "exposureMm": 5,
+      "materialThicknessMm": 0.3
+    },
+    {
+      "id": "D02",
+      "rank": "3",
+      "family": "left",
+      "widthMm": 72,
+      "bodyHeightMm": 82,
+      "tabHeightMm": 28,
+      "tabWidthMm": 20,
+      "tabOffsetMm": 2,
+      "exposureMm": 5,
+      "materialThicknessMm": 0.3
+    },
+    {
+      "id": "D03",
+      "rank": "4",
+      "family": "left",
+      "widthMm": 72,
+      "bodyHeightMm": 82,
+      "tabHeightMm": 33,
+      "tabWidthMm": 20,
+      "tabOffsetMm": 2,
+      "exposureMm": 5,
+      "materialThicknessMm": 0.3
+    },
+    {
+      "id": "D04",
+      "rank": "5",
+      "family": "left",
+      "widthMm": 72,
+      "bodyHeightMm": 82,
+      "tabHeightMm": 38,
+      "tabWidthMm": 20,
+      "tabOffsetMm": 2,
+      "exposureMm": 5,
+      "materialThicknessMm": 0.3
+    },
+    {
+      "id": "D05",
+      "rank": "6",
+      "family": "center",
+      "widthMm": 72,
+      "bodyHeightMm": 82,
+      "tabHeightMm": 18,
+      "tabWidthMm": 20,
+      "tabOffsetMm": 26,
+      "exposureMm": 18,
+      "materialThicknessMm": 0.3
+    },
+    {
+      "id": "D06",
+      "rank": "7",
+      "family": "center",
+      "widthMm": 72,
+      "bodyHeightMm": 82,
+      "tabHeightMm": 23,
+      "tabWidthMm": 20,
+      "tabOffsetMm": 26,
+      "exposureMm": 5,
+      "materialThicknessMm": 0.3
+    },
+    {
+      "id": "D07",
+      "rank": "8",
+      "family": "center",
+      "widthMm": 72,
+      "bodyHeightMm": 82,
+      "tabHeightMm": 28,
+      "tabWidthMm": 20,
+      "tabOffsetMm": 26,
+      "exposureMm": 5,
+      "materialThicknessMm": 0.3
+    },
+    {
+      "id": "D08",
+      "rank": "9",
+      "family": "center",
+      "widthMm": 72,
+      "bodyHeightMm": 82,
+      "tabHeightMm": 33,
+      "tabWidthMm": 20,
+      "tabOffsetMm": 26,
+      "exposureMm": 5,
+      "materialThicknessMm": 0.3
+    },
+    {
+      "id": "D09",
+      "rank": "10",
+      "family": "right",
+      "widthMm": 72,
+      "bodyHeightMm": 82,
+      "tabHeightMm": 18,
+      "tabWidthMm": 20,
+      "tabOffsetMm": 50,
+      "exposureMm": 18,
+      "materialThicknessMm": 0.3
+    },
+    {
+      "id": "D10",
+      "rank": "J",
+      "family": "right",
+      "widthMm": 72,
+      "bodyHeightMm": 82,
+      "tabHeightMm": 23,
+      "tabWidthMm": 20,
+      "tabOffsetMm": 50,
+      "exposureMm": 5,
+      "materialThicknessMm": 0.3
+    },
+    {
+      "id": "D11",
+      "rank": "Q",
+      "family": "right",
+      "widthMm": 72,
+      "bodyHeightMm": 82,
+      "tabHeightMm": 28,
+      "tabWidthMm": 20,
+      "tabOffsetMm": 50,
+      "exposureMm": 5,
+      "materialThicknessMm": 0.3
+    },
+    {
+      "id": "D12",
+      "rank": "K",
+      "family": "right",
+      "widthMm": 72,
+      "bodyHeightMm": 82,
+      "tabHeightMm": 33,
+      "tabWidthMm": 20,
+      "tabOffsetMm": 50,
+      "exposureMm": 5,
+      "materialThicknessMm": 0.3
+    },
+    {
+      "id": "D13",
+      "family": "base",
+      "widthMm": 72,
+      "bodyHeightMm": 82,
+      "tabHeightMm": 0,
+      "tabWidthMm": 0,
+      "tabOffsetMm": 0,
+      "exposureMm": 0,
+      "materialThicknessMm": 0.3
+    }
+  ],
+  "slots": [
+    {
+      "id": "C01",
+      "rank": "A",
+      "front": "D00",
+      "rear": "D01",
+      "z": 0.3
+    },
+    {
+      "id": "C02",
+      "rank": "2",
+      "front": "D01",
+      "rear": "D02",
+      "z": 1.8
+    },
+    {
+      "id": "C03",
+      "rank": "3",
+      "front": "D02",
+      "rear": "D03",
+      "z": 3.3
+    },
+    {
+      "id": "C04",
+      "rank": "4",
+      "front": "D03",
+      "rear": "D04",
+      "z": 4.8
+    },
+    {
+      "id": "C05",
+      "rank": "5",
+      "front": "D04",
+      "rear": "D05",
+      "z": 6.3
+    },
+    {
+      "id": "C06",
+      "rank": "6",
+      "front": "D05",
+      "rear": "D06",
+      "z": 7.8
+    },
+    {
+      "id": "C07",
+      "rank": "7",
+      "front": "D06",
+      "rear": "D07",
+      "z": 9.3
+    },
+    {
+      "id": "C08",
+      "rank": "8",
+      "front": "D07",
+      "rear": "D08",
+      "z": 10.8
+    },
+    {
+      "id": "C09",
+      "rank": "9",
+      "front": "D08",
+      "rear": "D09",
+      "z": 12.3
+    },
+    {
+      "id": "C10",
+      "rank": "10",
+      "front": "D09",
+      "rear": "D10",
+      "z": 13.8
+    },
+    {
+      "id": "C11",
+      "rank": "J",
+      "front": "D10",
+      "rear": "D11",
+      "z": 15.3
+    },
+    {
+      "id": "C12",
+      "rank": "Q",
+      "front": "D11",
+      "rear": "D12",
+      "z": 16.8
+    },
+    {
+      "id": "C13",
+      "rank": "K",
+      "front": "D12",
+      "rear": "D13",
+      "z": 18.3
+    }
+  ],
+  "mapping": [
+    {
+      "id": "C01",
+      "rank": "A",
+      "front": "D00",
+      "rear": "D01",
+      "z": 0.3,
+      "index": "A",
+      "suit": "H",
+      "position": "front",
+      "card": "AH"
+    },
+    {
+      "id": "C01",
+      "rank": "A",
+      "front": "D00",
+      "rear": "D01",
+      "z": 0.3,
+      "index": "A",
+      "suit": "C",
+      "position": "back",
+      "card": "AC"
+    },
+    {
+      "id": "C02",
+      "rank": "2",
+      "front": "D01",
+      "rear": "D02",
+      "z": 1.8,
+      "index": "A",
+      "suit": "H",
+      "position": "front",
+      "card": "2H"
+    },
+    {
+      "id": "C02",
+      "rank": "2",
+      "front": "D01",
+      "rear": "D02",
+      "z": 1.8,
+      "index": "A",
+      "suit": "C",
+      "position": "back",
+      "card": "2C"
+    },
+    {
+      "id": "C03",
+      "rank": "3",
+      "front": "D02",
+      "rear": "D03",
+      "z": 3.3,
+      "index": "A",
+      "suit": "H",
+      "position": "front",
+      "card": "3H"
+    },
+    {
+      "id": "C03",
+      "rank": "3",
+      "front": "D02",
+      "rear": "D03",
+      "z": 3.3,
+      "index": "A",
+      "suit": "C",
+      "position": "back",
+      "card": "3C"
+    },
+    {
+      "id": "C04",
+      "rank": "4",
+      "front": "D03",
+      "rear": "D04",
+      "z": 4.8,
+      "index": "A",
+      "suit": "H",
+      "position": "front",
+      "card": "4H"
+    },
+    {
+      "id": "C04",
+      "rank": "4",
+      "front": "D03",
+      "rear": "D04",
+      "z": 4.8,
+      "index": "A",
+      "suit": "C",
+      "position": "back",
+      "card": "4C"
+    },
+    {
+      "id": "C05",
+      "rank": "5",
+      "front": "D04",
+      "rear": "D05",
+      "z": 6.3,
+      "index": "A",
+      "suit": "H",
+      "position": "front",
+      "card": "5H"
+    },
+    {
+      "id": "C05",
+      "rank": "5",
+      "front": "D04",
+      "rear": "D05",
+      "z": 6.3,
+      "index": "A",
+      "suit": "C",
+      "position": "back",
+      "card": "5C"
+    },
+    {
+      "id": "C06",
+      "rank": "6",
+      "front": "D05",
+      "rear": "D06",
+      "z": 7.8,
+      "index": "A",
+      "suit": "H",
+      "position": "front",
+      "card": "6H"
+    },
+    {
+      "id": "C06",
+      "rank": "6",
+      "front": "D05",
+      "rear": "D06",
+      "z": 7.8,
+      "index": "A",
+      "suit": "C",
+      "position": "back",
+      "card": "6C"
+    },
+    {
+      "id": "C07",
+      "rank": "7",
+      "front": "D06",
+      "rear": "D07",
+      "z": 9.3,
+      "index": "A",
+      "suit": "H",
+      "position": "front",
+      "card": "7H"
+    },
+    {
+      "id": "C07",
+      "rank": "7",
+      "front": "D06",
+      "rear": "D07",
+      "z": 9.3,
+      "index": "A",
+      "suit": "C",
+      "position": "back",
+      "card": "7C"
+    },
+    {
+      "id": "C08",
+      "rank": "8",
+      "front": "D07",
+      "rear": "D08",
+      "z": 10.8,
+      "index": "A",
+      "suit": "H",
+      "position": "front",
+      "card": "8H"
+    },
+    {
+      "id": "C08",
+      "rank": "8",
+      "front": "D07",
+      "rear": "D08",
+      "z": 10.8,
+      "index": "A",
+      "suit": "C",
+      "position": "back",
+      "card": "8C"
+    },
+    {
+      "id": "C09",
+      "rank": "9",
+      "front": "D08",
+      "rear": "D09",
+      "z": 12.3,
+      "index": "A",
+      "suit": "H",
+      "position": "front",
+      "card": "9H"
+    },
+    {
+      "id": "C09",
+      "rank": "9",
+      "front": "D08",
+      "rear": "D09",
+      "z": 12.3,
+      "index": "A",
+      "suit": "C",
+      "position": "back",
+      "card": "9C"
+    },
+    {
+      "id": "C10",
+      "rank": "10",
+      "front": "D09",
+      "rear": "D10",
+      "z": 13.8,
+      "index": "A",
+      "suit": "H",
+      "position": "front",
+      "card": "10H"
+    },
+    {
+      "id": "C10",
+      "rank": "10",
+      "front": "D09",
+      "rear": "D10",
+      "z": 13.8,
+      "index": "A",
+      "suit": "C",
+      "position": "back",
+      "card": "10C"
+    },
+    {
+      "id": "C11",
+      "rank": "J",
+      "front": "D10",
+      "rear": "D11",
+      "z": 15.3,
+      "index": "A",
+      "suit": "H",
+      "position": "front",
+      "card": "JH"
+    },
+    {
+      "id": "C11",
+      "rank": "J",
+      "front": "D10",
+      "rear": "D11",
+      "z": 15.3,
+      "index": "A",
+      "suit": "C",
+      "position": "back",
+      "card": "JC"
+    },
+    {
+      "id": "C12",
+      "rank": "Q",
+      "front": "D11",
+      "rear": "D12",
+      "z": 16.8,
+      "index": "A",
+      "suit": "H",
+      "position": "front",
+      "card": "QH"
+    },
+    {
+      "id": "C12",
+      "rank": "Q",
+      "front": "D11",
+      "rear": "D12",
+      "z": 16.8,
+      "index": "A",
+      "suit": "C",
+      "position": "back",
+      "card": "QC"
+    },
+    {
+      "id": "C13",
+      "rank": "K",
+      "front": "D12",
+      "rear": "D13",
+      "z": 18.3,
+      "index": "A",
+      "suit": "H",
+      "position": "front",
+      "card": "KH"
+    },
+    {
+      "id": "C13",
+      "rank": "K",
+      "front": "D12",
+      "rear": "D13",
+      "z": 18.3,
+      "index": "A",
+      "suit": "C",
+      "position": "back",
+      "card": "KC"
+    },
+    {
+      "id": "C01",
+      "rank": "A",
+      "front": "D00",
+      "rear": "D01",
+      "z": 0.3,
+      "index": "B",
+      "suit": "D",
+      "position": "front",
+      "card": "AD"
+    },
+    {
+      "id": "C01",
+      "rank": "A",
+      "front": "D00",
+      "rear": "D01",
+      "z": 0.3,
+      "index": "B",
+      "suit": "S",
+      "position": "back",
+      "card": "AS"
+    },
+    {
+      "id": "C02",
+      "rank": "2",
+      "front": "D01",
+      "rear": "D02",
+      "z": 1.8,
+      "index": "B",
+      "suit": "D",
+      "position": "front",
+      "card": "2D"
+    },
+    {
+      "id": "C02",
+      "rank": "2",
+      "front": "D01",
+      "rear": "D02",
+      "z": 1.8,
+      "index": "B",
+      "suit": "S",
+      "position": "back",
+      "card": "2S"
+    },
+    {
+      "id": "C03",
+      "rank": "3",
+      "front": "D02",
+      "rear": "D03",
+      "z": 3.3,
+      "index": "B",
+      "suit": "D",
+      "position": "front",
+      "card": "3D"
+    },
+    {
+      "id": "C03",
+      "rank": "3",
+      "front": "D02",
+      "rear": "D03",
+      "z": 3.3,
+      "index": "B",
+      "suit": "S",
+      "position": "back",
+      "card": "3S"
+    },
+    {
+      "id": "C04",
+      "rank": "4",
+      "front": "D03",
+      "rear": "D04",
+      "z": 4.8,
+      "index": "B",
+      "suit": "D",
+      "position": "front",
+      "card": "4D"
+    },
+    {
+      "id": "C04",
+      "rank": "4",
+      "front": "D03",
+      "rear": "D04",
+      "z": 4.8,
+      "index": "B",
+      "suit": "S",
+      "position": "back",
+      "card": "4S"
+    },
+    {
+      "id": "C05",
+      "rank": "5",
+      "front": "D04",
+      "rear": "D05",
+      "z": 6.3,
+      "index": "B",
+      "suit": "D",
+      "position": "front",
+      "card": "5D"
+    },
+    {
+      "id": "C05",
+      "rank": "5",
+      "front": "D04",
+      "rear": "D05",
+      "z": 6.3,
+      "index": "B",
+      "suit": "S",
+      "position": "back",
+      "card": "5S"
+    },
+    {
+      "id": "C06",
+      "rank": "6",
+      "front": "D05",
+      "rear": "D06",
+      "z": 7.8,
+      "index": "B",
+      "suit": "D",
+      "position": "front",
+      "card": "6D"
+    },
+    {
+      "id": "C06",
+      "rank": "6",
+      "front": "D05",
+      "rear": "D06",
+      "z": 7.8,
+      "index": "B",
+      "suit": "S",
+      "position": "back",
+      "card": "6S"
+    },
+    {
+      "id": "C07",
+      "rank": "7",
+      "front": "D06",
+      "rear": "D07",
+      "z": 9.3,
+      "index": "B",
+      "suit": "D",
+      "position": "front",
+      "card": "7D"
+    },
+    {
+      "id": "C07",
+      "rank": "7",
+      "front": "D06",
+      "rear": "D07",
+      "z": 9.3,
+      "index": "B",
+      "suit": "S",
+      "position": "back",
+      "card": "7S"
+    },
+    {
+      "id": "C08",
+      "rank": "8",
+      "front": "D07",
+      "rear": "D08",
+      "z": 10.8,
+      "index": "B",
+      "suit": "D",
+      "position": "front",
+      "card": "8D"
+    },
+    {
+      "id": "C08",
+      "rank": "8",
+      "front": "D07",
+      "rear": "D08",
+      "z": 10.8,
+      "index": "B",
+      "suit": "S",
+      "position": "back",
+      "card": "8S"
+    },
+    {
+      "id": "C09",
+      "rank": "9",
+      "front": "D08",
+      "rear": "D09",
+      "z": 12.3,
+      "index": "B",
+      "suit": "D",
+      "position": "front",
+      "card": "9D"
+    },
+    {
+      "id": "C09",
+      "rank": "9",
+      "front": "D08",
+      "rear": "D09",
+      "z": 12.3,
+      "index": "B",
+      "suit": "S",
+      "position": "back",
+      "card": "9S"
+    },
+    {
+      "id": "C10",
+      "rank": "10",
+      "front": "D09",
+      "rear": "D10",
+      "z": 13.8,
+      "index": "B",
+      "suit": "D",
+      "position": "front",
+      "card": "10D"
+    },
+    {
+      "id": "C10",
+      "rank": "10",
+      "front": "D09",
+      "rear": "D10",
+      "z": 13.8,
+      "index": "B",
+      "suit": "S",
+      "position": "back",
+      "card": "10S"
+    },
+    {
+      "id": "C11",
+      "rank": "J",
+      "front": "D10",
+      "rear": "D11",
+      "z": 15.3,
+      "index": "B",
+      "suit": "D",
+      "position": "front",
+      "card": "JD"
+    },
+    {
+      "id": "C11",
+      "rank": "J",
+      "front": "D10",
+      "rear": "D11",
+      "z": 15.3,
+      "index": "B",
+      "suit": "S",
+      "position": "back",
+      "card": "JS"
+    },
+    {
+      "id": "C12",
+      "rank": "Q",
+      "front": "D11",
+      "rear": "D12",
+      "z": 16.8,
+      "index": "B",
+      "suit": "D",
+      "position": "front",
+      "card": "QD"
+    },
+    {
+      "id": "C12",
+      "rank": "Q",
+      "front": "D11",
+      "rear": "D12",
+      "z": 16.8,
+      "index": "B",
+      "suit": "S",
+      "position": "back",
+      "card": "QS"
+    },
+    {
+      "id": "C13",
+      "rank": "K",
+      "front": "D12",
+      "rear": "D13",
+      "z": 18.3,
+      "index": "B",
+      "suit": "D",
+      "position": "front",
+      "card": "KD"
+    },
+    {
+      "id": "C13",
+      "rank": "K",
+      "front": "D12",
+      "rear": "D13",
+      "z": 18.3,
+      "index": "B",
+      "suit": "S",
+      "position": "back",
+      "card": "KS"
+    }
+  ],
+  "depth": 19.8,
+  "band": {
+    "width": 72,
+    "length": 43.8
+  }
+}

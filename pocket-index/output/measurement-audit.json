@@ -1,0 +1,106 @@
+{
+  "checked": "2026-11-07",
+  "cardProfiles": [
+    {
+      "id": "bicycle",
+      "name": "Bicycle Rider Back Standard / Jumbo",
+      "width": 63,
+      "height": 88,
+      "source": "Bicycle official 2025 Originals catalogue, printed page 14 (PDF page 1)",
+      "url": "https://de.bicyclecards.com/wp-content/uploads/sites/2/EU2024RETL002_RetailCat25_DE_ES_LowRes_Originals.pdf",
+      "thickness": null,
+      "insideWidth": 66,
+      "totalWidthClearance": 3,
+      "eachSideClearance": 1.5,
+      "cardTop": 94,
+      "cardAboveBody": 12,
+      "lowestTabAboveCard": 6
+    },
+    {
+      "id": "copag",
+      "name": "Copag Paper Single Deck (poker)",
+      "width": 63.5,
+      "height": 88.9,
+      "source": "Copag USA official product page: 2.5 × 3.5 inches",
+      "url": "https://www.copagusa.com/collections/all/products/copag-paper-single-deck",
+      "thickness": null,
+      "insideWidth": 66,
+      "totalWidthClearance": 2.5,
+      "eachSideClearance": 1.25,
+      "cardTop": 94.9,
+      "cardAboveBody": 12.9,
+      "lowestTabAboveCard": 5.1
+    }
+  ],
+  "designEnvelope": {
+    "width": 63.5,
+    "height": 88.9,
+    "thicknessAssumption": 0.32
+  },
+  "construction": {
+    "dividerWidth": 72,
+    "bodyHeight": 82,
+    "dividerThicknessAssumption": 0.3,
+    "spacerWidth": 72,
+    "spacerHeight": 76,
+    "sideRail": 3,
+    "floorHeight": 6,
+    "railSupportHeight": 70,
+    "insideWidth": 66,
+    "finishedGapTarget": 1.2,
+    "totalFreeDepthAtAssumedCardThickness": 0.56,
+    "tabWidth": 20,
+    "tabColumnOffsets": [
+      2,
+      26,
+      50
+    ],
+    "tabColumnGaps": [
+      4,
+      4
+    ],
+    "tabStep": 5,
+    "tabHeights": [
+      100,
+      105,
+      110,
+      115,
+      120,
+      100,
+      105,
+      110,
+      115,
+      100,
+      105,
+      110,
+      115
+    ],
+    "bareDepth": 19.8,
+    "bareHeight": 120,
+    "wrappedDepth": 20.1,
+    "wrappedHeight": 120.15,
+    "tapeWidth": 72,
+    "tapeFlatLengthNominal": 43.8,
+    "tapeBendGuidesNominal": [
+      12,
+      31.8
+    ]
+  },
+  "limits": {
+    "hypotheticalCardWidth": 63.8,
+    "hypotheticalInsideWidth": 65.5,
+    "widthClearance": 1.7,
+    "hypotheticalCardThickness": 0.35,
+    "hypotheticalGap": 1.1,
+    "depthClearance": 0.4,
+    "maxCardHeightFor5mmLowestTabExposure": 89
+  },
+  "unresolved": [
+    "Card thickness: 0.32 mm is assumed, not manufacturer-verified.",
+    "Neither cited nominal size specifies manufacturing tolerances or corner radii.",
+    "Stock, adhesive and tape thicknesses require physical measurement.",
+    "Tape length and bend guides use a zero-thickness layout; real tape must be fitted and trimmed around the measured stack.",
+    "5 mm tab exposure is nominal: cutting errors and material distortion can reduce it.",
+    "Insertion, selective retrieval, flex, retention and pocket fit have not been physically tested."
+  ]
+}

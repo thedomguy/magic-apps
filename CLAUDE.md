@@ -9,6 +9,12 @@
 - `MagicNotes/` — submodule, `thedomguy/magic-notes`. Apple Notes replica (SwiftUI + UIKit editor,
   XcodeGen). Blueprint: `reports/Apple Notes replica guide.md`. Rebuild with
   `MagicNotes/scripts/run-on-device.sh`, same rule as the calculator.
+- `pocket-index/` — plain folder (not a submodule). Paper pocket index for a 52-card deck:
+  TypeScript generator → `index.html` viewer (3D model, loading layouts, guide) and `parts.html`
+  print sheets. `npm run build` regenerates and runs every check; print sheets must stay 1:1 A4.
+  `scripts/deploy.sh` builds and publishes to https://domguy.dev/prototypes/pocket-index/ (Hetzner).
+- `docs/magicians-guide.md` — visual performer's guide for the whole rig (peek, fake Lock Screen,
+  Air Lock). Update it when a secret gesture or Air Lock step changes.
 - `docs/unity-link.md` — how the apps reach UnityOS (Bluetooth LE, local Wi-Fi, internet). Change
   both sides together.
 

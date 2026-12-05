@@ -1,0 +1,17 @@
+variant,divider,rank,quantity_pair,width_mm,height_mm,tab_offset_mm,tab_width_mm,material
+V01,D00,A,2,72,100,2,20,0.30 mm cardstock
+V02,D01,2,2,72,105,2,20,0.30 mm cardstock
+V03,D02,3,2,72,110,2,20,0.30 mm cardstock
+V04,D03,4,2,72,115,2,20,0.30 mm cardstock
+V05,D04,5,2,72,120,2,20,0.30 mm cardstock
+V06,D05,6,2,72,100,26,20,0.30 mm cardstock
+V07,D06,7,2,72,105,26,20,0.30 mm cardstock
+V08,D07,8,2,72,110,26,20,0.30 mm cardstock
+V09,D08,9,2,72,115,26,20,0.30 mm cardstock
+V10,D09,10,2,72,100,50,20,0.30 mm cardstock
+V11,D10,J,2,72,105,50,20,0.30 mm cardstock
+V12,D11,Q,2,72,110,50,20,0.30 mm cardstock
+V13,D12,K,2,72,115,50,20,0.30 mm cardstock
+V14,D13,,2,72,82,0,0,0.30 mm cardstock
+S01,,,26,72,76,0,0,1.20 mm finished bonded board
+T01,,,2,72,43.8,0,0,0.15 mm cloth tape

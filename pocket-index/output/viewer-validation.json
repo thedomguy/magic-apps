@@ -1,0 +1,11 @@
+{
+  "checks": [
+    "Solid WebGL mesh inventory, orbit drag, rear camera, card toggle and GLB export",
+    "Inline SVG guide, eight sheets, 16 parts and 52 card entries",
+    "Layer slider and exploded view",
+    "Four-section navigation and mobile overflow",
+    "A4 print CSS and print-button dispatch",
+    "Existing PDFs unchanged"
+  ],
+  "errors": []
+}
